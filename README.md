@@ -1,79 +1,143 @@
-# Mini ERP - Desafio Técnico
+# Mini ERP# Mini ERP
 
-Sistema ERP simplificado desenvolvido em PHP puro seguindo arquitetura MVC para demonstração de habilidades técnicas.
 
-## 🔗 Acesso ao Projeto
 
-**Link do Repositório:** https://github.com/cleber7/mini-erp
+Sistema ERP simplificado desenvolvido em PHP puro seguindo arquitetura MVC.Sistema ERP simplificado desenvolvido em PHP puro seguindo arquitetura MVC.
 
-> ⚠️ **Importante:** Este é um projeto PHP que roda localmente. É necessário clonar o repositório e fazer o setup local para visualizar.
 
-## 📋 Funcionalidades Implementadas
 
-- **Gestão de Produtos**: CRUD completo com variações e imagens
-- **Controle de Estoque**: Monitoramento de quantidades
-- **Sistema de Carrinho**: Carrinho com aplicação de cupons de desconto
-- **Painel Administrativo**: Interface responsiva com Bootstrap
+## Funcionalidades## Funcionalidades
 
-## 🚀 Stack Técnico
 
-- **PHP 7.4+** com arquitetura MVC custom
-- **MySQL** para persistência de dados
-- **Bootstrap 5.3.0** para interface responsiva
-- **jQuery 3.7.0** para interações dinâmicas
-- **Apache** com URL rewriting (.htaccess)
 
-## 📁 Arquitetura MVC
+- Gestão de Produtos: CRUD completo com variações e imagens- Gestão de Produtos: CRUD completo com variações e imagens
 
-```
-app/
-├── controllers/     # Lógica de negócio
-├── models/         # Acesso a dados
-├── views/          # Templates PHP
-└── config/         # Configurações e roteamento
-```
+- Controle de Estoque: Monitoramento de quantidades- Controle de Estoque: Monitoramento de quantidades
 
-## ⚙️ Como Executar
+- Sistema de Carrinho: Carrinho com aplicação de cupons de desconto- Sistema de Carrinho: Carrinho com aplicação de cupons de desconto
 
-### Requisitos
-- XAMPP (PHP 7.4+ e MySQL)
+- Painel Administrativo: Interface responsiva com Bootstrap- Painel Administrativo: Interface responsiva com Bootstrap
 
-### Setup Rápido
-1. Clone o projeto no `htdocs` do XAMPP
-2. Importe o arquivo `sql/database.sql` no phpMyAdmin
-3. Acesse: `http://localhost/mini_ERP/`
 
-### Configuração (se necessário)
-Edite `app/config/config.php` para ajustar credenciais do banco:
-```php
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'mini_erp');
-define('DB_USER', 'root');
-define('DB_PASS', '');
-```
 
-## 🎯 Aspectos Técnicos Demonstrados
+## Tecnologias## Tecnologias
 
-- **Arquitetura MVC**: Separação clara de responsabilidades
-- **POO**: Classes com herança e encapsulamento
-- **Banco de Dados**: Relacionamentos, foreign keys, transactions
-- **Segurança**: Prepared statements, validação de dados
-- **Frontend**: Interface responsiva, AJAX, validação client-side
-- **Roteamento**: Sistema de URLs amigáveis
+
+
+- PHP 7.4+ com arquitetura MVC- PHP 7.4+ com arquitetura MVC
+
+- MySQL- MySQL
+
+- Bootstrap 5.3.0- Bootstrap 5.3.0
+
+- jQuery 3.7.0- jQuery 3.7.0
+
+- Apache com URL rewriting- Apache com URL rewriting
+
+
+
+## Arquitetura## Arquitetura
+
+
+
+``````
+
+app/app/
+
+├── controllers/     # Lógica de negócio├── controllers/     # Lógica de negócio
+
+├── models/         # Acesso a dados├── models/         # Acesso a dados
+
+├── views/          # Templates PHP├── views/          # Templates PHP
+
+└── config/         # Configurações e roteamento└── config/         # Configurações e roteamento
+
+``````
+
+
+
+## Como Executar## Como Executar
+
+
+
+### Requisitos### Requisitos
+
+- XAMPP (PHP 7.4+ e MySQL)- XAMPP (PHP 7.4+ e MySQL)
+
+
+
+### Setup### Setup
+
+1. Clone o projeto no `htdocs` do XAMPP1. Clone o projeto no `htdocs` do XAMPP
+
+2. Importe o arquivo `sql/database.sql` no phpMyAdmin2. Importe o arquivo `sql/database.sql` no phpMyAdmin
+
+3. Acesse: `http://localhost/mini_ERP/`3. Acesse: `http://localhost/mini_ERP/`
+
+
+
+### Configuração### Configuração
+
+Edite `app/config/config.php` se necessário:Edite `app/config/config.php` se necessário:
+
+```php```php
+
+define('DB_HOST', 'localhost');define('DB_HOST', 'localhost');
+
+define('DB_NAME', 'mini_erp');define('DB_NAME', 'mini_erp');
+
+define('DB_USER', 'root');define('DB_USER', 'root');
+
+define('DB_PASS', '');define('DB_PASS', '');
+
+``````
+
+
+
+## Recursos Técnicos## 🎯 Aspectos Técnicos Demonstrados
+
+
+
+- Arquitetura MVC com separação de responsabilidades- **Arquitetura MVC**: Separação clara de responsabilidades
+
+- POO com herança e encapsulamento- **POO**: Classes com herança e encapsulamento
+
+- Relacionamentos de banco de dados com foreign keys- **Banco de Dados**: Relacionamentos, foreign keys, transactions
+
+- Prepared statements para segurança- **Segurança**: Prepared statements, validação de dados
+
+- Interface responsiva com AJAX- **Frontend**: Interface responsiva, AJAX, validação client-side
+
+- Sistema de roteamento com URLs amigáveis- **Roteamento**: Sistema de URLs amigáveis
+
 - **Padrões**: PSR-like autoloading, organização de código
+
+## Áreas do Sistema
 
 ## � Funcionalidades
 
-**Área Pública:**
-- Catálogo de produtos com paginação
-- Carrinho de compras com sessões
-- Sistema de cupons de desconto
+**Pública:**
+
+- Catálogo de produtos**Área Pública:**
+
+- Carrinho de compras- Catálogo de produtos com paginação
+
+- Sistema de cupons- Carrinho de compras com sessões
+
+- Checkout- Sistema de cupons de desconto
+
 - Checkout com validação
 
-**Painel Admin:**
-- Dashboard com métricas
-- CRUD de produtos e variações
-- Gestão de estoque
+**Administrativa:**
+
+- Dashboard com métricas**Painel Admin:**
+
+- CRUD de produtos- Dashboard com métricas
+
+- Gestão de estoque- CRUD de produtos e variações
+
+- Listagem de pedidos- Gestão de estoque
+
 - Listagem de pedidos
 
 ---
